@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>לעולם לא קרה · ניקיון דירות בגוש דן</title>
+<meta name="description" content="לעולם לא קרה — ניקיון דירות ובתים בגוש דן. בלי טפסים, בלי מחשבונים. הודעה אחת בוואטסאפ וזה כאילו מעולם לא קרה.">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/heebo-hebrew-900-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/heebo-hebrew-700-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/desktop/frame-01.webp" media="(orientation:landscape)">
+<link rel="preload" as="image" href="assets/mobile/frame-01.webp" media="(orientation:portrait)">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== fixed apartment stage ===== -->
+<div class="stage" aria-hidden="true">
+  <canvas class="stage__canvas" id="stageCanvas"></canvas>
+</div>
+
+<!-- ===== navigation ===== -->
+<header class="nav">
+  <a class="brand" href="#top" data-k="brand">לעולם לא קרה</a>
+  <div class="nav__spacer" aria-hidden="true"></div>
+  <div class="ctrl lang" role="group" aria-label="Language / שפה">
+    <button type="button" data-lang="he" aria-pressed="true">HE</button>
+    <span class="lang__sep" aria-hidden="true">/</span>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+  <a class="ctrl ctrl--wa nav__whatsapp" data-wa target="_blank" rel="noopener">
+    <svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.1-.3.2-.5 0-.7-.3-1.4-.6-2-1.4-.4-.5-.7-1.1-.8-1.3-.1-.2 0-.4.1-.5l.4-.4c.1-.2.1-.3.2-.5s0-.3 0-.5c0-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.4.6.3 1 .4 1.4.5.6.2 1.1.2 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1 0-.1-.2-.2-.4-.3Z"/></svg>
+    <span data-k="waShort">דברו איתנו בוואטסאפ</span>
+  </a>
+  <a class="ctrl ctrl--ig nav__instagram" href="https://instagram.com/lo.haya.cleaning" target="_blank" rel="noopener" data-k-aria="igAria">
+    <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+    <span>Instagram</span>
+  </a>
+</header>
+
+<main class="page" id="top">
+
+  <!-- 1 · HERO -->
+  <section class="beat hero" data-side="start" aria-labelledby="heroName">
+    <div class="hero__inner">
+      <div class="mark reveal">
+        <span class="mark__eyebrow">
+          <span data-k="heroEyebrow">זה</span>
+        </span>
+        <h1 class="name" id="heroName" data-k-html="heroName"><span>לעולם</span><span>לא קרה</span></h1>
+        <span class="desc" data-k-html="heroDesc">נקיון דירות בגוש דן</span>
+      </div>
+      <div class="cta-row reveal">
+        <a class="btn btn--primary" data-wa data-hero-cta target="_blank" rel="noopener" data-k="heroCta1">תור של הדירה שלי!</a>
+        <a class="btn btn--ghost" href="#process" data-slow-scroll data-k="heroCta2">איך זה עובד?</a>
+      </div>
+    </div>
+    <a class="scroll-cue reveal" href="#services" data-slow-scroll>
+      <span data-k="scrollCue">בואו איתנו לנקות את הדירה</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <!-- 2 · no judgment line -->
+  <section class="beat judgment" data-side="end" aria-hidden="false">
+    <div class="beat__inner">
+      <p class="lead reveal" data-k-html="judgeLine">אין לנו זמן לשפוט - רק לנקות</p>
+    </div>
+  </section>
+
+  <!-- 3 · SERVICE SELECTOR -->
+  <section class="beat services" data-side="start" id="services" aria-labelledby="svcHead">
+    <div class="services__inner">
+      <div class="section-head reveal">
+        <h2 id="svcHead" data-k="svcHead">לא משנה מה קרה</h2>
+        <p data-k="svcSub">אנחנו תמיד פה עבורכם</p>
+      </div>
+      <div class="rows reveal" role="list"></div>
+    </div>
+  </section>
+
+  <!-- 4 · PROCESS -->
+  <section class="beat process" data-side="end" id="process" aria-labelledby="procHead">
+    <div class="process__inner">
+      <h2 class="section-head reveal" id="procHead" data-k="procHead" style="color:#fff">שלושה צעדים פשוטים</h2>
+      <ol class="steps reveal"></ol>
+    </div>
+  </section>
+
+  <!-- 5 · PROOF -->
+  <section class="beat proof" data-side="start" id="reviews" aria-labelledby="proofStat">
+    <div class="proof__inner">
+      <p class="stat reveal" id="proofStat" data-k-html="proofStat"><b>117</b> דירות שכחו מה קרה החודש</p>
+      <div class="rating reveal">
+        <strong>4.9<span style="opacity:.6">/5</span></strong>
+        <span data-k="proofReviews">דירוג ממוצע</span>
+      </div>
+      <div class="reviews reveal"></div>
+    </div>
+  </section>
+
+  <!-- 6 · FINALE -->
+  <section class="beat finale" data-side="end" aria-labelledby="finaleHead">
+    <div class="finale__inner">
+      <h2 class="reveal" id="finaleHead" data-k="finaleHead">כאילו מעולם לא קרה</h2>
+      <p class="reveal" data-k="finaleSub">הודעה אחת בוואטסאפ. אנחנו לוקחים מכאן.</p>
+      <div class="finale__links reveal">
+        <a class="btn btn--primary" id="finaleCta" data-wa target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.1-.3.2-.5 0-.7-.3-1.4-.6-2-1.4-.4-.5-.7-1.1-.8-1.3-.1-.2 0-.4.1-.5l.4-.4c.1-.2.1-.3.2-.5s0-.3 0-.5c0-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.4.6.3 1 .4 1.4.5.6.2 1.1.2 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1 0-.1-.2-.2-.4-.3Z"/></svg>
+          <span data-k="waShort">דברו איתנו בוואטסאפ</span>
+        </a>
+        <a class="btn btn--instagram" href="https://instagram.com/lo.haya.cleaning" target="_blank" rel="noopener" data-k-aria="igAria">
+          <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          <span>Instagram</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== footer ===== -->
+<footer class="footer" id="contact">
+  <nav class="footer__nav" data-k-aria="footerNavAria">
+    <h2 data-k="footerNav">ניווט</h2>
+    <a href="#services" data-slow-scroll data-k="footerWork">איך אנחנו עובדים</a>
+    <a href="#process" data-slow-scroll data-k="footerHow">איך זה עובד</a>
+    <a href="#reviews" data-slow-scroll data-k="footerReviews">מה חושבים עלינו</a>
+    <a data-wa target="_blank" rel="noopener" data-k="footerContact">ליצור קשר</a>
+  </nav>
+  <div class="footer__center">
+    <div class="footer__brand" data-k="brand">לעולם לא קרה</div>
+    <div class="footer__rights" data-k="rights">© 2026 לעולם לא קרה. כל הזכויות שמורות.</div>
+  </div>
+  <div class="footer__meta">
+    <div data-k="address">רבי טרפון 18, בני ברק</div>
+    <div><a href="mailto:hello@neverhappened.co.il">hello@neverhappened.co.il</a></div>
+    <div><a href="tel:+972505550184" class="coral">050-555-0184</a></div>
+    <div class="footer__links">
+      <a class="btn btn--primary" data-wa target="_blank" rel="noopener"><span data-k="waShort">דברו איתנו בוואטסאפ</span></a>
+      <a class="btn btn--instagram" href="https://instagram.com/lo.haya.cleaning" target="_blank" rel="noopener" data-k-aria="igAria">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
